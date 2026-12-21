@@ -8,9 +8,11 @@ Verified Forge builds in this branch:
 | --- | --- | --- |
 | 1.7.2-10.12.2.1161-mc172 | `bundles/1.7.2/forge-1.7.2-10.12.2.1161-mc172-legacy-v1.zip` | existing immutable bundle |
 | 1.7.2-10.12.2.1161-mc172 | `bundles/1.7.2/forge-1.7.2-10.12.2.1161-mc172-legacy-v2.zip` | `9ee27b957ab1011def2e848526300c7d600c59a515533cec52e87e3dce0c2f4b` |
+| 1.7.2-10.12.2.1161-mc172 | `bundles/1.7.2/forge-1.7.2-10.12.2.1161-mc172-legacy-v3.zip` | `05105f7b0019ba2b88ad606d2e3151d74c1b541c08b5cd19927f916c5adf8e19` |
 
 The v2 bundle adds the official Forge LegacyJavaFixer 1.0 tweak required by
-this historical build on Java 8u20 and newer. Both archives remain immutable.
+this historical build on Java 8u20 and newer. All archives remain immutable;
+the v3 archive additionally normalizes its JSON files to UTF-8 without a BOM.
 
 The `main` branch contains only the branch index. Runtime bundles are split by Minecraft version so the launcher can fetch the exact Forge build from its dedicated branch.
 
