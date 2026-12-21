@@ -14,3 +14,4 @@ The launcher selects the exact bundle by Forge build and verifies its SHA-256 be
 | 1.16.1-32.0.99 | `bundles/1.16.1/forge-1.16.1-32.0.99.zip` | eb1df9321cf106ec8688848523ac473efcc5dfa9c938bca2de48a42c6a71a424 |
 | 1.16.1-32.0.98 | `bundles/1.16.1/forge-1.16.1-32.0.98.zip` | bf92f1de20c69343040cd7fb3a69f744f3805ddcf686082b35c5c18d2d8d8c73 |
 | 1.16.1-32.0.97 | `bundles/1.16.1/forge-1.16.1-32.0.97.zip` | a39e9b676c83bfd5ace6febb334c1cb6e16d8fc96bfec14047673c5d82f1703c |
+| 1.16.1-32.0.96 | `bundles/1.16.1/forge-1.16.1-32.0.96.zip` | 7044253575804e778e5922b64558450c4349695a7cc56136a07c8d85ba6b1f2f |
