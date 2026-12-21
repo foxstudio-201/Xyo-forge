@@ -1,5 +1,17 @@
 # Xyo Forge bundle branches
 
+## Minecraft 1.7.2
+
+Verified Forge builds in this branch:
+
+| Forge build | Bundle | SHA-256 |
+| --- | --- | --- |
+| 1.7.2-10.12.2.1161-mc172 | `bundles/1.7.2/forge-1.7.2-10.12.2.1161-mc172-legacy-v1.zip` | existing immutable bundle |
+| 1.7.2-10.12.2.1161-mc172 | `bundles/1.7.2/forge-1.7.2-10.12.2.1161-mc172-legacy-v2.zip` | `9ee27b957ab1011def2e848526300c7d600c59a515533cec52e87e3dce0c2f4b` |
+
+The v2 bundle adds the official Forge LegacyJavaFixer 1.0 tweak required by
+this historical build on Java 8u20 and newer. Both archives remain immutable.
+
 The `main` branch contains only the branch index. Runtime bundles are split by Minecraft version so the launcher can fetch the exact Forge build from its dedicated branch.
 
 | Minecraft | Branch | Bundles |
