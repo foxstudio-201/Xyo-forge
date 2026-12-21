@@ -12,4 +12,5 @@ installer receipt and client receipt before launch.
 | 1.12-14.21.0.2323 | `bundles/1.12/forge-1.12-14.21.0.2323-offline-v1.zip` | a27a5607050a728a461e5e3da73b5e9525aa952f9bb73e002af14d2075b714c9 |
 | 1.12-14.21.0.2324 | `bundles/1.12/forge-1.12-14.21.0.2324-offline-v1.zip` | 4bde89428a2026ae1bb80c57d6d25c71f5444e18cc26012dd58b66fe91232fa3 |
 | 1.12-14.21.1.2439 | `bundles/1.12/forge-1.12-14.21.1.2439-offline-v1.zip` | 22ac41cd3efdf24af98003b35c795039af05420b610ef0a47f8df5358659f9b4 |
+| 1.12-14.21.1.2440 | `bundles/1.12/forge-1.12-14.21.1.2440-offline-v1.zip` | 02d7c7a9be0e0549c2d8ac4da32e47e6cc7766fcf672c56d403fa1b485c44e66 |
 | 1.12-14.21.1.2443 | `bundles/1.12/forge-1.12-14.21.1.2443-legacy-v1.zip` | 25934d36a12273992ba498d59e2258669728da4c9d8f576096428c18c699abc6 |
