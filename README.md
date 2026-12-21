@@ -9,3 +9,4 @@ The launcher selects the exact bundle by Forge build and verifies its SHA-256 be
 | 1.15.1-30.0.38 | `bundles/1.15.1/forge-1.15.1-30.0.38-offline-v1.zip` | f44a0973f42512be0d07441053eba745967843e8392656b60deab09e01f43cf6 |
 | 1.15.1-30.0.39 | `bundles/1.15.1/forge-1.15.1-30.0.39-offline-v1.zip` | 12cf9dec8ccbd364c38c9f29204670c586b430b5ebb0c6a51826090b5c88b6d3 |
 | 1.15.1-30.0.40 | `bundles/1.15.1/forge-1.15.1-30.0.40-offline-v1.zip` | c30699cf3847974e52b52a426c8c7e53812ee7a57cfb191e34da3cc695bb970b |
+| 1.15.1-30.0.41 | `bundles/1.15.1/forge-1.15.1-30.0.41-offline-v1.zip` | b8853ce7eda6c3c5d15304e7cef233add7a08ad1baa6a16ab7f7f8a618dcb20f |
