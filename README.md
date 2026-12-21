@@ -10,6 +10,7 @@ Verified Forge builds in this branch:
 | 1.7.2-10.12.2.1161-mc172 | `bundles/1.7.2/forge-1.7.2-10.12.2.1161-mc172-legacy-v2.zip` | `9ee27b957ab1011def2e848526300c7d600c59a515533cec52e87e3dce0c2f4b` |
 | 1.7.2-10.12.2.1161-mc172 | `bundles/1.7.2/forge-1.7.2-10.12.2.1161-mc172-legacy-v3.zip` | `05105f7b0019ba2b88ad606d2e3151d74c1b541c08b5cd19927f916c5adf8e19` |
 | 1.7.2-10.12.2.1161-mc172 | `bundles/1.7.2/forge-1.7.2-10.12.2.1161-mc172-legacy-v4.zip` | `6ffef9faad13412ec338494d20428bfcd3c04b59a39f871cc450a0b8383d3ff6` |
+| 1.7.2-10.12.2.1161-mc172 | `bundles/1.7.2/forge-1.7.2-10.12.2.1161-mc172-legacy-v5.zip` | `f7487a0a63b6af26dce9fecbc1f3bded5a697c5c21b5625eefbccbe9ea7eee08` |
 
 The v2 bundle adds the official Forge LegacyJavaFixer 1.0 tweak required by
 this historical build on Java 8u20 and newer. All archives remain immutable;
