@@ -1,0 +1,8 @@
+# Forge bundles for Minecraft 1.15.1
+
+This branch contains verified offline Forge bundles for Minecraft 1.15.1.
+The launcher selects the exact bundle by Forge build and verifies its SHA-256 before extraction.
+
+| Forge build | Archive | SHA-256 |
+| --- | --- | --- |
+| 1.15.1-30.0.51 | `bundles/1.15.1/forge-1.15.1-30.0.51.zip` | 10c2f8027af49d650e6fd9e9fb0b34b28cf4e41a1a428caebb414bab548f9a3c |
