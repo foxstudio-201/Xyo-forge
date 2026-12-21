@@ -7,4 +7,5 @@ installer receipt and client receipt before launch.
 | Forge build | Archive | SHA-256 |
 | --- | --- | --- |
 | 1.12-14.21.0.2320 | `bundles/1.12/forge-1.12-14.21.0.2320-offline-v1.zip` | 51bb8bf9844b382761ca4517831a6e50aac2335bb9869faf10e70150715b3caf |
+| 1.12-14.21.0.2321 | `bundles/1.12/forge-1.12-14.21.0.2321-offline-v1.zip` | ed3d3d5bf361d73c4bce807a1397c3098c90587da4a64bef3a7fb815e528ca94 |
 | 1.12-14.21.1.2443 | `bundles/1.12/forge-1.12-14.21.1.2443-legacy-v1.zip` | 25934d36a12273992ba498d59e2258669728da4c9d8f576096428c18c699abc6 |
