@@ -14,3 +14,4 @@ The launcher selects the exact bundle by Forge build and verifies its SHA-256 be
 | 1.14.4-28.2.27 | `bundles/1.14.4/forge-1.14.4-28.2.27-offline-v1.zip` | 45934de8b77e97d83d725e924fcbb05330c16b57bd7ade9e4b77e17e2960825f |
 | 1.14.4-28.2.28 | `bundles/1.14.4/forge-1.14.4-28.2.28-offline-v1.zip` | f661da65722e154d55202853622ce29316117ec890abfd6794dff01a4dcbef31 |
 | 1.14.4-28.2.26 | `bundles/1.14.4/forge-1.14.4-28.2.26-offline-v1.zip` | f2f03933f66fd06b989612ddd4a0a1c3f8f9e09cbd5a11fd5f95441925930d40 |
+| 1.14.4-28.2.25 | `bundles/1.14.4/forge-1.14.4-28.2.25-offline-v1.zip` | 67beeafd9fc5d4443502710992af9329b6def3331ff549b218735084ed17f959 |
