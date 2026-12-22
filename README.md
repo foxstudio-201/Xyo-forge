@@ -1,9 +1,17 @@
-# Forge bundles for Minecraft 1.20.1
+# Xyo Forge bundles — Minecraft 1.20.1
 
-This branch contains verified offline Forge bundles for Minecraft 1.20.1.
-The launcher selects the exact bundle by Forge build and verifies its SHA-256 before extraction.
+Official Forge client bundles, one ZIP per pinned build.
 
-| Forge build | Archive | SHA-256 |
-| --- | --- | --- |
-| 1.20.1-47.4.32 | `bundles/1.20.1/forge-1.20.1-47.4.32.zip` | 1ee3b9b13905aebecdce211de03f40c925681f20d9eb65cee1c6690241e26a85 |
-| 1.20.1-47.4.30 | `bundles/1.20.1/forge-1.20.1-47.4.30.zip` | 31bab24487f56cf950d23899cad253bcad464d3ee9bd67b1c7c1ee303aed0096 |
+| Forge build | ZIP SHA-256 | Installer SHA-256 |
+|---|---|---|
+| 1.20.1-47.0.0 | `025006595b282c478b9f6fe4698c598654db320e2820ac4792b85e97119c33b0` | `40c9ad57d599a69a85246962280bc6e1861f1e1704beaecc68a39f7b2e878961` |
+| 1.20.1-47.0.1 | `d2a527d40661df1e834477fcb3e1f144fb016b6f7a271624a094f4c0670e01b7` | `e4e7323f3149f44da2e8e39bce7352f9b4821d0b31ebcf2db3c13d75306af217` |
+| 1.20.1-47.0.2 | `8faef5bec81a6648ef6f09d7ab688cd6fdb6ccd9c1926f4ac1f26c2a735efdd8` | `010fe4afa43589c8dced4a7208216be4c15cf33aa56164e7fd901be4e74e56ed` |
+| 1.20.1-47.0.3 | `6eaffd6be8c1c1f20923598701d46843028e23ec53f2d2b6a482fa56299ca94d` | `28f79fa5ee6118280c971953c45d55924f3ec01e23acdb192e57ee461cdd7c55` |
+| 1.20.1-47.0.4 | `135df2a090d6d2d07ccc8145fad6d9254167cc98e2d8b5cd6cb6bb86f53c63d3` | `6cd4eac32cc1a458f338df11c8597594dbd0a63b86ce337033b410105e330656` |
+| 1.20.1-47.4.27 | `6438de2a0b1c9ddd40c789acd98c1d1d297f4bcd5f16314fc4d03fa3134eb44c` | `14d3c95898b2d7b21cec9fc337ec497388062c1eae4d2cc8bb9fee4670410576` |
+| 1.20.1-47.4.28 | `7ee19cec61f2fcce0d1bc62926200fefb36dd7f0b14d8c87b5f39e717cc9df39` | `d615397a6b2f1e99d4b454e2db2b4ca2e94be91d5e0243c8c7e023d965db39e7` |
+| 1.20.1-47.4.29 | `ce016ede8df6c6c45051213455da2544badb7c6d202046382ce1cac59028263e` | `a60f4e219abc6ae5ab5c9c0458741fbb8aba15deaf444810ff61bf3e94e907f4` |
+| 1.20.1-47.4.30 | `c2e3f608b6f2d07fe9b5015ddf1e8b08f32371817bd3cfd296a75eb9e335b693` | `03c93515c9ed35a6217e0e67f0dabdf075f0e64d2a09207916241e2467847ce9` |
+| 1.20.1-47.4.32 | `71cdb81e841663700f5541f68a03a2b7996436d3552780281d3a1cd492faf152` | `bb9c8b89d6ec14ada5b9c7bd46c9465f6cda655e6dac5a9dd4ebf0d53d0c88c3` |
+
