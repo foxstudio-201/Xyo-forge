@@ -1,8 +1,17 @@
-# Forge bundles for Minecraft 1.19.4
+# Xyo Forge bundles — Minecraft 1.19.4
 
-This branch contains verified offline Forge bundles for Minecraft 1.19.4.
-The launcher selects the exact bundle by Forge build and verifies its SHA-256 before extraction.
+Official Forge client bundles, one ZIP per pinned build. Each ZIP contains the generated profile, verified Forge runtime libraries, receipt and SHA-256 pins.
 
-| Forge build | Archive | SHA-256 |
-| --- | --- | --- |
-| 1.19.4-45.4.5 | `bundles/1.19.4/forge-1.19.4-45.4.5.zip` | 7fa6d13990247cd33c20b931a45f615f29e0c37cb9796ded6178b1817d0ecd74 |
+| Forge build | ZIP SHA-256 | Installer SHA-256 |
+|---|---|---|
+| 1.19.4-45.0.0 | `ad7551feb3575b8519e358672d6fbbec06cd49172a8544043ec32af1f7d73e50` | `8da626ad3334af7405468f8435eb7cde7d60984d14f98649e1f5af1ff3055150` |
+| 1.19.4-45.0.1 | `5a8fada36602298d39fe0f3f6d6d94e5c5a151e678250ad60fc014750a2d788a` | `588407b92f038bc65b0865e387fa1ebcac031539941ea3d33ec9f56bcef9fa47` |
+| 1.19.4-45.0.4 | `aeb2e70af29753d41398101354c67925847e4b6cd88730519409695c149af2e4` | `077c9b455e5cb1c2bad3522585a6eb12b4fa239049589a443c875df56ee3b14e` |
+| 1.19.4-45.0.6 | `9333f9320eb724a877ee16c4cf16dbc304166495e889cfe1edc0415586d4dd76` | `02ddc5eb6b2b07b72c59c11f3e736d877c397e7536730f53b4602e43c92b1d6c` |
+| 1.19.4-45.0.8 | `3c436e65a4a5b7e9d218f9760cddd82e178deb2e8dff180d067cef93b37487ad` | `bd96becee8826d2c76547d8f0fb5874acef8e1c7badb4999fa92cf58bb4856c6` |
+| 1.19.4-45.4.0 | `423d7b3379582693edf9e15b0837633bf104614402ec4e75c50f2cee88b1fdcf` | `6643bb8c21f409cc528ff656daf60c206d304cc77bf529bbbab4b336004dfc53` |
+| 1.19.4-45.4.1 | `70b3e6a698a42c93039f4592c15b0063c994726a2c593a341c788979119d610c` | `9cc81da8f5ee2640c125a2ff3fd99ad59cd6d6f0047488f69f9443c5853be42c` |
+| 1.19.4-45.4.2 | `ece7131c510efb8b0385c3650eba9e851014c7c2027d6d691368f6fb28dda9d3` | `8c7f7f077bff13a61bf5d0fe0f7b22f81bc9b46076c415bb80b6b24133cd0e1c` |
+| 1.19.4-45.4.3 | `1231dfd9ade8d2ab67f3aa0a96ecae9ce0186cd4de5557f1058b0ea76d4fcdbc` | `5c43f532eeee2edacd74cc5d0e069975f267f49950740e8a1a893c9ccc74a53a` |
+| 1.19.4-45.4.5 | `c0b59f3d5ad05dbf4bb10bb74286dc40fd6078c3d665899ebfc6610e20669240` | `1b4475d6ece01e7242855504fbe0fe37ac79efd7b3281bf42b8dcf390d421f35` |
+
