@@ -1,8 +1,17 @@
-# Forge bundles for Minecraft 1.20.2
+# Xyo Forge bundles — Minecraft 1.20.2
 
-This branch contains verified offline Forge bundles for Minecraft 1.20.2.
-The launcher selects the exact bundle by Forge build and verifies its SHA-256 before extraction.
+Official Forge client bundles, one ZIP per pinned build.
 
-| Forge build | Archive | SHA-256 |
-| --- | --- | --- |
-| 1.20.2-48.1.0 | `bundles/1.20.2/forge-1.20.2-48.1.0.zip` | ae71a2c430e75c8b32bd4ce752b955c1a5a3a37d41aa28f7f928f82fdac4174f |
+| Forge build | ZIP SHA-256 | Installer SHA-256 |
+|---|---|---|
+| 1.20.2-48.0.0 | `6ca80b2dfbdd8193c45e4e1b0ede240b1450dfbb97fe2fe375abf273c0855de0` | `9a765fe043536670d570b663236fefbfa39dbb87e425c7322865952d98a3de0f` |
+| 1.20.2-48.0.1 | `6e6512b944f70ac1b97046e41db1f10bfc92bdb7e1843d1b0dbe2bc16966810f` | `337980f1aa92df9b8f8e0d21c04505e53907d2d1c82216cf6accb99faa3df5b0` |
+| 1.20.2-48.0.4 | `2386dfd356fceabdb19ed6b6f87cd672b03a0516a916c9dd924fb7840c48f5c7` | `0fa464172f7472ab35ae488c2fa33346b2677c3260cd4740329c6ef23be2b4bf` |
+| 1.20.2-48.0.6 | `2e0bb447b5649d4dbc2ce67bfef5a1eca5cd776d4fdffd3f9c2b7fc5bf3159ce` | `df3d8ef87ee11ba93abd5fd6fdec4c262bbbafc58f25a3bd2b611715c2d95805` |
+| 1.20.2-48.0.7 | `e1586bee61e85f4a6957a0128a23905781f3b305646f35d73935ac40695ed588` | `c9fb654f71e05ff0b0f93c879163091467aeaedd6c6ecb3f0f0f2d6650fda697` |
+| 1.20.2-48.0.45 | `89b283f3e19ca9853261d262a1c85e6b6744b344d8bdab1c21a1a936068c0746` | `a3f291eb44487cbbcfd2affd2d72a7901b233828724b4a9de4b4f85b235c5fd7` |
+| 1.20.2-48.0.47 | `705590d7884f2693c5958a142e21f4b726b7f1486452e24ea73f1f9701f313ef` | `dd87bd3457e481a79ecac5161f12945373b40dcf3f34399f9109cf68f15e9cdc` |
+| 1.20.2-48.0.48 | `cf4545a1ed8f2321339c04a6218e4b698e5ee47a44029e95b01a0abe61ad60fa` | `fd91b8feb644ecabe89d1ea874248c124f1ee041cc49af8cfca91eb93399f02e` |
+| 1.20.2-48.0.49 | `5bd0b76edf81a11f27247101dd02b1cd78547bae5bf5b24d5f204f313da36d95` | `8c06a0d16ac7e130bf07085944698378d21e3fadaf551e66185116c2e49af7c0` |
+| 1.20.2-48.1.0 | `a25aa86c88d852163feb4ac406fbd6b92c1a2e052cba402e54f8aaae8c8e6884` | `10c3f124c8c6b9c2550e0003ebf014c8d24f8ef6b4b9d76fd4619cdc6013eef6` |
+
