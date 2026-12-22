@@ -1,8 +1,14 @@
-# Forge bundles for Minecraft 1.20
+# Xyo Forge bundles — Minecraft 1.20
 
-This branch contains verified offline Forge bundles for Minecraft 1.20.
-The launcher selects the exact bundle by Forge build and verifies its SHA-256 before extraction.
+Official Forge client bundles, one ZIP per pinned build.
 
-| Forge build | Archive | SHA-256 |
-| --- | --- | --- |
-| 1.20-46.0.14 | `bundles/1.20/forge-1.20-46.0.14.zip` | 2bba72679024558ff97ef1f007e5a2f96aad941f9d036b446f4d73878bfc21d8 |
+| Forge build | ZIP SHA-256 | Installer SHA-256 |
+|---|---|---|
+| 1.20-46.0.1 | `c00b7f4286cecf9170fcfa52b7c26643a47adb3668369aeafe420e7b5ad6d920` | `0998e396f768454a528c59862c6fb5837b0201175d686d0c498dee4671a15199` |
+| 1.20-46.0.2 | `175ada3dd41c4c736338c1ee33b6eae8f421374d70cc3debccdc7d3a9ab417a6` | `7ea0d1780e99f6ec55acd00d96934eb75e9f77f8a986b93c7cf844a63dfd4380` |
+| 1.20-46.0.10 | `52ba97cd1a58869d4de73267e52b2ff200b37ac3626bff9fd9350df7127a8da8` | `e94cf05d3fe16b772372848e3fb66892789731a96781b652f76598bc25f2fb39` |
+| 1.20-46.0.11 | `6613004719aebe1c76652f1a1ba63a66333a5d11e5d8cd01079a3db45331da4c` | `120aed5d6808613c3e45679dce363d64cf29842b38d796425d065290530d0f7c` |
+| 1.20-46.0.12 | `f14f88acc1ba19597758fe65d4caddea17ba16a9ba07e12d70e29c2c7a6a3150` | `84962129713b19700c37636f2c0532177ad6e8f1598410bf34b94f70ef7f2949` |
+| 1.20-46.0.13 | `78ba7b19478d1e0dfd743850c608cad39c9a7582edd95034fb1686ce11b6921c` | `64ca6ce54e0dea9e90684ec2c24903a83be659d7765a496ccf74dab93bf22f22` |
+| 1.20-46.0.14 | `268058b2e4553ec814a782bd46608df2b5cd808cb877d124a4e7127cd8424603` | `9357a3ebdc113e39a535d47c5300dbcca943261a12ddda4861949e1e88d785d6` |
+
