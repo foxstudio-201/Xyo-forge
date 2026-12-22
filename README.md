@@ -14,4 +14,4 @@ The launcher selects the exact bundle by Forge build and verifies its SHA-256 be
 | 1.19.3-44.1.18 | `bundles/1.19.3/forge-1.19.3-44.1.18.zip` | 26823d21e52e5b23b52322478d73b5067a3e755b6fd3f994f33a5c8c90c036c8 |
 | 1.19.3-44.1.20 | `bundles/1.19.3/forge-1.19.3-44.1.20.zip` | 5b2892e9a73ce009bbc13884a1559cf487d68d8cd9eb87863b7f5ec96c584fde |
 | 1.19.3-44.1.22 | `bundles/1.19.3/forge-1.19.3-44.1.22.zip` | ae9c440a225bcf92496394e5b56b6ba71c6babb446fc07d7a33bf00b2f9ddce9 |
-| 1.19.3-44.1.23 | `bundles/1.19.3/forge-1.19.3-44.1.23.zip` | 20dbc4868b6e3e9b818a12f7b0eec5d1fefb48072e7dc69f0a255e62ab481de1 |
+| 1.19.3-44.1.23 | `bundles/1.19.3/forge-1.19.3-44.1.23.zip` | b637dbe3866dfa39662d61748bc0c64fae78fd98080ae66f80c168e1c1689b9a |
